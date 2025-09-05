@@ -1,0 +1,9 @@
+1.Clasificar requerimientos
+
+El sistema deberá permitir a los usuarios realizar pagos con tarjeta de crédito y confirmar la transacción en menos de 3 segundos. Funcional
+
+El sistema deberá enviar un correo electrónico de confirmación al cliente después de realizar una compra, y este correo deberá enviarse en formato HTML legible en dispositivos móviles. Funcional
+
+El sistema deberá registrar cada intento de inicio de sesión fallido e impedir nuevos intentos durante 15 minutos después de 5 fallos consecutivos.  No Funcional
+
+El sistema deberá permitir el registro de nuevos usuarios con una interfaz intuitiva y accesible según las pautas WCAG 2.1 nivel AA. Funcional

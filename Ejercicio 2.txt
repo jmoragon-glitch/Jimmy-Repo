@@ -1,0 +1,13 @@
+Para cada uno de los siguientes requerimientos, identifique si está bien redactado o no y justifique su respuesta.
+
+La ciudad de Oro Verde ha decidido implementar un sistema de gestión de estacionamientos con el objetivo de optimizar la ocupación y facilitar el pago electrónico. 
+
+El sistema debe permitir a los usuarios buscar espacios disponibles, reservar estacionamientos, procesar pagos en línea y recibir notificaciones sobre el estado de sus reservas. Además, se requiere que la interfaz sea accesible desde dispositivos móviles.
+
+Requerimientos del sistema: 
+
+RF-01: El sistema debe permitir a los usuarios reservar un espacio de estacionamiento. Bien redactado, claro y al punto, no es ambigüo y define la acción concreta
+RF-04: El sistema debe enviar una confirmación de reserva mediante mensaje o correo electrónico. Podría mejorar, podría especificar o decidirse por uno u otro de los canales de comunicación
+RF-05: El sistema debe proporcionar actualizaciones en tiempo real sobre la ocupación de los estacionamientos.
+RNF-02: El sistema debe procesar los pagos en un tiempo máximo de 3 segundos bajo condiciones estándar.
+RNF-05: El sistema debe mantener la integridad de los datos durante las horas pico.
